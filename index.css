@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  min-width: 400px;
+  background-color: #f4f7f5;
+  color: #26352c;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d5dfd8;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  outline: none;
+  background-color: white;
+}
+
+#quote-container {
+  background-color: #eaf2ed;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #d5e3d9;
+}
+
+#quote-container h3 {
+  color: #286344;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+#quote-el {
+  color: #234d35;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+button {
+  background-color: #286344;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 15px;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #fff;
+  color: #286344;
+}
+
+#delete-btn {
+  background-color: white;
+  color: #286344;
+  border: 1px solid #286344;
+}
+
+#delete-btn:hover {
+  background-color: #fd0404;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 22px;
+}
+
+li {
+  background-color: white;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  border: 1px solid #e1e9e3;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+  overflow-wrap: anywhere;
+}
+li strong {
+  display: inline-block;
+  color: #234d35;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+li a {
+  color: #397653;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+li hr {
+  border: none;
+  border-top: 1px solid #42c366;
+  margin: 10px 0 0;
+}
+
+li a:hover {
+  opacity: 60%;
+  text-decoration: underline;
+}
